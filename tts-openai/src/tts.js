@@ -1,3 +1,5 @@
+load("vietnamese-processor.js");
+
 /**
  * voice synthesis
  * @see https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create
@@ -10,7 +12,7 @@ function execute(text, voiceId) {
 		model: OPENAI_API_MODEL,
 		voice: voiceId,
 		response_format: "wav",
-		input: text
+		input: localConfig.getItem("VI_processor", "false") === "true" ? processVietnameseText(text) : text
 	};
 	const audiocpp_options = get_audiocpp_options();
 	if (Object.keys(audiocpp_options).length > 0) req_body.options = audiocpp_options;

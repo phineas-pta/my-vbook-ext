@@ -5,6 +5,13 @@
 function execute() {
 	if (OPENAI_API_show_advanced === "true") {
 		return Response.success({
+			VI_processor: {
+				title: "Enable pre-processing for Vietnamese text",
+				subtitle: "ONLY FOR MODEL failed to read number, example: OmniVoice, Piper",
+				mode: "toggle",
+				default: localConfig.getItem("VInormalize", "false"),
+			},
+
 			// values not universal, effects depend on models
 			// i choose these options because they are present in almost any TTS models
 			temperature: {

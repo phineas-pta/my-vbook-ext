@@ -2,7 +2,7 @@
 	"metadata": {
 		"name": "OpenAI-like TTS",
 		"author": "phineas-pta",
-		"version": 3,
+		"version": 4,
 		"description": "(support selfhost)",
 		"source": "https://example.com",
 		"type": "tts",
@@ -14,7 +14,7 @@
 		"tts": "tts.js"
 	},
 	"config": {
-		"preload_size": 3,
+		"preload_size": 5,
 		"preload_parallel": true,
 		"max_length": 1000,
 		"OPENAI_API_URL": {
@@ -36,7 +36,7 @@
 			"default": "gpt-realtime-2.1-mini"
 		},
 		"OPENAI_API_show_advanced": {
-			"title": "ONLY FOR ADVANCED USERS who selfhost audio.cpp and know their model capabilities",
+			"title": "ADVANCED OPTIONS: for power users who selfhost audio.cpp and know their model capabilities",
 			"subtitle": "toggle the button, exit and comeback to activate; change the values you want, UNCHANGED VALUES WILL BE IGNORED",
 			"mode": "toggle",
 			"default": "false"

@@ -22,8 +22,9 @@ ng dùng cần phải nhập 3 settings:
 👉 [hướng dẫn setup chạy local trên pc](tts-openai/README.md) 👈
 
 TODO:
-- [ ] tinh chỉnh code từ NghiTTS để chạy dc trên Rhino JS, bị lỗi rất khó chịu: https://github.com/nghimestudio/nghitts/blob/main/src/utils/vietnamese-processor.js
+- [x] tinh chỉnh code từ NghiTTS để chạy dc processor đối với model ko đọc dc chữ số
 - [ ] tìm kiếm nguyên nhân lỗi file gguf của NghiTTS (nền PiperTTS)
+- [ ] tìm thêm các model tiếng việt khác dc hỗ trợ với `audio.cpp`
 
 ## trợ lý (chatbot) = OpenAI-compatible API endpoints
 
@@ -61,6 +62,7 @@ hướng dẫn viết extensions + hàng mẫu:
 
 - OpenRouter: `https://openrouter.ai/api/v1` (ít bị kiểm duyệt)
 - Venice: `https://api.venice.ai/api/v1` (uncensored)
+- HuggungFace: `https://router.huggingface.co/v1`
 - OpenAI: `https://api.openai.com/v1`
 - Claude: `https://api.anthropic.com/v1`
 - Gemini: `https://generativelanguage.googleapis.com/v1beta/openai`
