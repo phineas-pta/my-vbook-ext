@@ -17,6 +17,8 @@ tải file gguf: https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/blob/main
 
 tải thêm folder 25 giọng mặc định [`vieneu_voices`](vieneu_voices.zip) (nguồn: lấy từ cùng repo huggingface ở trên)
 
+*update: bản fine-tune đỡ lỗi hơn:* https://huggingface.co/doof-ferb/vienue-v3-turbo-enhanced-gguf/blob/main/vieneu-v3-turbo-enhanced-q8_0.gguf
+
 tải thêm `sea-g2p`:
 - link: https://github.com/pnnbao97/sea-g2p/releases/latest
 - file `sea_g2p.bin`
@@ -217,11 +219,11 @@ sửa file `config.json` thêm đường dẫn tới 2 file `speaker.emb.txt` v�
 
 <details name="matching-name">
 
-<summary>OmniVoice: nặng hơn + có clone voice dễ setup hơn (lỗi ko đọc dc chữ số)</summary>
+<summary>OmniVoice: nặng hơn + có clone voice dễ setup hơn</summary>
 
 tải file gguf: https://huggingface.co/doof-ferb/KhanhTTS-OmniVoice-GGUF/blob/main/KhanhTTS-OmniVoice-q8_0.gguf
 
-lỗi ko đọc dc chữ số, cần viết function để normalizer
+lỗi ko đọc dc chữ số: cần bật advanced options > bật pre-process
 
 chuẩn bị file audio để clone voice
 

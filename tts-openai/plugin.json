@@ -2,7 +2,7 @@
 	"metadata": {
 		"name": "OpenAI-like TTS",
 		"author": "phineas-pta",
-		"version": 4,
+		"version": 5,
 		"description": "(support selfhost)",
 		"source": "https://example.com",
 		"type": "tts",

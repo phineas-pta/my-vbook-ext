@@ -9,7 +9,7 @@ function execute() {
 				title: "Enable pre-processing for Vietnamese text",
 				subtitle: "ONLY FOR MODEL failed to read number, example: OmniVoice, Piper",
 				mode: "toggle",
-				default: localConfig.getItem("VInormalize", "false"),
+				default: localConfig.getItem("VI_processor", "false"),
 			},
 
 			// values not universal, effects depend on models
