@@ -283,6 +283,9 @@ ví dụ pc có gpu nvidia clone voice Nguyễn Ngọc Ngạn
 			"family": "higgs_audio_tts",
 			"path": "higgs-audio-v3-tts-4b-q8_0.gguf",
 			"task": "tts",
+			"default_request_options": {
+				"allow_incomplete_generation": true
+			},
 			"voice_presets": {
 				"ngocngan3701": {
 					"voice_ref": "rZnygcVV3vI.wav",
@@ -290,7 +293,11 @@ ví dụ pc có gpu nvidia clone voice Nguyễn Ngọc Ngạn
 				}
 			}
 		}
-	]
+	],
+	"default_session_options": {
+		"higgs_audio_tts.attention": "flash",
+		"higgs_audio_tts.reference_prefill_mode": "exact"
+	}
 }
 ```
 
@@ -359,7 +366,7 @@ trong vBook, phần cài đặt của extension:
 tham khảo 1 số model khác xem #1
 
 còn rất nhiều model đa ngôn ngữ khác, xem thêm:
-- `audio.cpp`: https://github.com/0xShug0/audio.cpp/tree/main/docs/models
+- `audio.cpp`: https://github.com/0xShug0/audio.cpp/tree/main/docs/tts.md
 - `CrispASR`: https://github.com/CrispStrobe/CrispASR/blob/main/docs/tts.md
 - `llama.cpp`: https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md
 
