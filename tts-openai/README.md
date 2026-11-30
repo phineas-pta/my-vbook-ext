@@ -11,7 +11,7 @@ chuẩn bị model và khởi tạo file `config.json`:
 
 <details name="matching-name">
 
-<summary>VieNeu TTS: nhanh + nhẹ + nhiều giọng (có tính năng clone voice nhưng setup hơi phức tạp)</summary>
+<summary>VieNeu TTS: nhanh + nhẹ + nhiều giọng (có tính năng clone voice nhưng cần python)</summary>
 
 tải file gguf: https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/blob/main/gguf/vieneu-v3-turbo-q8_0.gguf
 
@@ -261,6 +261,43 @@ ví dụ pc có gpu nvidia clone voice Nguyễn Ngọc Ngạn
 
 <details name="matching-name">
 
+<summary>Boson Higgs Audio TTS v3: nặng hơn nhiều + có clone voice + chất lượng cao hơn</summary>
+
+tải file gguf: https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/Higgs-Audio-v3-TTS-4B-GGUF/higgs-audio-v3-tts-4b-q8_0.gguf
+
+chuẩn bị file audio để clone voice
+
+ví dụ pc có gpu nvidia clone voice Nguyễn Ngọc Ngạn
+
+```json
+{
+	"host": "0.0.0.0",
+	"port": 5000,
+	"backend": "cuda",
+	"threads": 1,
+	"max_loaded_models": 1,
+	"cors_origins": "*",
+	"models": [
+		{
+			"id": "higgs",
+			"family": "higgs_audio_tts",
+			"path": "higgs-audio-v3-tts-4b-q8_0.gguf",
+			"task": "tts",
+			"voice_presets": {
+				"ngocngan3701": {
+					"voice_ref": "rZnygcVV3vI.wav",
+					"reference_text": "Kính thưa quý vị, từ bao nhiêu năm qua, tất cả các băng đọc truyện của Nguyễn Ngọc Ngạn do trung tâm Thuý Nga thực hiện, đã bị những người lạ đưa lên bừa bãi trên mạng."
+				}
+			}
+		}
+	]
+}
+```
+
+</details>
+
+<details name="matching-name">
+
 <summary>Piper: nhẹ nhất nhưng ko có clone voice</summary>
 
 **file gguf đang bị lỗi chưa dùng dc**
@@ -319,7 +356,12 @@ trong vBook, phần cài đặt của extension:
 
 `audio.cpp` chưa hỗ trợ api key nên vụ bảo mật ae phải tự xử lí
 
-`audio.cpp` còn hỗ trợ rất nhiều model đa ngôn ngữ khác, xem thêm: https://github.com/0xShug0/audio.cpp/tree/main/docs/models
+tham khảo 1 số model khác xem #1
+
+còn rất nhiều model đa ngôn ngữ khác, xem thêm:
+- `audio.cpp`: https://github.com/0xShug0/audio.cpp/tree/main/docs/models
+- `CrispASR`: https://github.com/CrispStrobe/CrispASR/blob/main/docs/tts.md
+- `llama.cpp`: https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md
 
 nếu audio quá chậm thì giảm độ dài tối đa xuống dưới 100
 ![](https://github.com/user-attachments/assets/f1378f47-f7a9-4559-8d82-4afda9a245d1)
