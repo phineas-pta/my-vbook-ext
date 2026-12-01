@@ -265,6 +265,8 @@ ví dụ pc có gpu nvidia clone voice Nguyễn Ngọc Ngạn
 
 tải file gguf: https://huggingface.co/audio-cpp/audio.cpp-gguf/blob/main/Higgs-Audio-v3-TTS-4B-GGUF/higgs-audio-v3-tts-4b-q8_0.gguf
 
+lỗi nhiều lúc đoạn text quá dài sẽ bị tắt tiếng
+
 chuẩn bị file audio để clone voice
 
 ví dụ pc có gpu nvidia clone voice Nguyễn Ngọc Ngạn
@@ -369,8 +371,10 @@ còn rất nhiều model đa ngôn ngữ khác, xem thêm:
 - `audio.cpp`: https://github.com/0xShug0/audio.cpp/tree/main/docs/tts.md
 - `CrispASR`: https://github.com/CrispStrobe/CrispASR/blob/main/docs/tts.md
 - `llama.cpp`: https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal/tts.md
+- `sglang`: https://github.com/sgl-project/sglang-omni/blob/main/docs/basic_usage/tts.md
+- `vllm`: https://github.com/vllm-project/vllm-omni/blob/main/examples/online_serving/text_to_speech/README.md
 
-nếu audio quá chậm thì giảm độ dài tối đa xuống dưới 100
-![](https://github.com/user-attachments/assets/f1378f47-f7a9-4559-8d82-4afda9a245d1)
+nếu audio quá chậm thì giảm độ dài tối đa xuống dưới 100<br/>
+<img width="475" src="https://github.com/user-attachments/assets/f1378f47-f7a9-4559-8d82-4afda9a245d1" />
 
 giải pháp tốt hơn là đợi vBook hỗ trợ streaming cho tts
